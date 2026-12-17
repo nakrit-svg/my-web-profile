@@ -1,6 +1,6 @@
 /* ภารกิจที่ 2: จัดสไตล์ <body> */
 body {
-  background-color: papayawhip;
+  background-color: #d5fcff;
   font-family: Arial, sans-serif;
 }
 
@@ -18,24 +18,41 @@ body {
 /* ภารกิจที่ 4: จัดสไตล์รูปภาพ <img> */
 .card img {
   border-radius: 50%;
+  width: 100px;
+  height: 100px;
   display: block;
   margin: 0 auto 15px;
 }
 
 /* ภารกิจที่ 5: จัดสไตล์ชื่อ #profile-name */
 #profile-name {
-  color: #333333;
+  color: #000000;
   text-align: center;
 }
 
 /* ภารกิจที่ 6: จัดสไตล์ .bio */
 .bio {
-  color: #666666;
-  font-size: 14px;
+  color: #474747;
+  font-size: 15px;
 }
 
 /* ภารกิจที่ 7: จัดสไตล์ <ul> */
 ul {
   list-style-type: none;
   padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* จัดสไตล์ทักษะแต่ละอัน */
+ul li {
+  border: 2px solid #d5fcff;
+  border-radius: 20px;
+  color: #2f6f9f;
+  padding: 4px 14px;
+}
+
+header h1 {
+  text-align: center;
 }
